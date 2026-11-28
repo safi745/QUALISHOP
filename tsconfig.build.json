@@ -1,0 +1,6 @@
+{
+  "extends": "./tsconfig.json",
+  "include": ["src/**/*", "db/data-source.ts"],
+  "exclude": ["node_modules", "test", "dist", "**/*spec.ts", "frontend", "db/view-db.ts"]
+}
+
